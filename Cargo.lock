@@ -152,9 +152,9 @@ dependencies = [
 
 [[package]]
 name = "hcl-edit"
-version = "0.9.3"
+version = "0.9.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3ab35d988dc879e293759e29b430a4ba9e6125965eec6fd0dfab0cb349e172d7"
+checksum = "562c25584610e7fdaa26824eb2aa81386e17ffbf19e397c514b0a2b9855f41dc"
 dependencies = [
  "fnv",
  "hcl-primitives",
